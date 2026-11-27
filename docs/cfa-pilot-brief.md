@@ -446,6 +446,7 @@ email Iris now read the same collection and the same tools.
   (next check 2026-11-13).
   Check 2026-11-13 (item #2911): still no files added or changed; baseline is now 2026-11-13 (next check 2026-11-20).
   Check 2026-11-20 (item #3809): still no files added or changed; baseline is now 2026-11-20 (next check 2026-11-27).
+  Check 2026-11-27 (item #4537): still no files added or changed; baseline is now 2026-11-27 (next check 2026-12-04).
 
 ### 2026-11-04 — from the CfA session (Jax): Elsie first-week scope, and what stands between her and live
 
